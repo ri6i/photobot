@@ -1,0 +1,18 @@
+{
+  "studio_name": "Your Studio Name",
+  "services": [
+    "Weddings",
+    "Portraits",
+    "Corporate",
+    "Events"
+  ],
+  "packages": {
+    "Weddings": "Custom packages available. Typical coverage 6-10 hours.",
+    "Portraits": "Studio or on-location sessions. Contact for quote.",
+    "Corporate": "Headshots and events. Contact for quote.",
+    "Events": "Hourly coverage with optional add-ons."
+  },
+  "turnaround": "Standard digital gallery delivery within 2-4 weeks.",
+  "contact_policy": "We collect minimal details (name, email, event date) to follow up.",
+  "privacy_note": "We respect GDPR and do not share client data with third parties."
+}
